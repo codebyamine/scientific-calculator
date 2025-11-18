@@ -1,29 +1,28 @@
 # 🧮 Scientific Calculator
 
+
+
 ## 📋 Project Description
 
-A practical and user-friendly scientific calculator built with core web technologies (HTML, CSS, JavaScript). Supports basic and advanced mathematical operations with a beautiful and smooth user interface.
-
-### 🇩🇪 Kurzbeschreibung auf Deutsch
-
-Ein wissenschaftlicher Taschenrechner mit modernem Design, der grundlegende und erweiterte mathematische Operationen unterstützt. Entwickelt mit HTML, CSS und JavaScript.
+A user-friendly scientific calculator built with HTML, CSS, and JavaScript. Supports both basic and scientific operations.
 
 ## ✨ Features
-
-### Basic Operations
-- Addition (+)
-- Subtraction (-)
-- Multiplication (×)
-- Division (÷)
-
-### Scientific Functions
-- Trigonometric: sin, cos, tan
-- Logarithm (log₁₀)
-- Square Root (√)
-- Square (x²)
-- Exponential (eˣ)
-- Power (xʸ)
-- Pi (π)
+- Basic: +, -, ×, ÷
+- Scientific: sin, cos, tan, log₁₀, √, x², eˣ, xʸ, π
 
 ## 📁 Project Structure
+scientific-calculator/
+│
+├── index.html
+├── styles.css
+├── script.js
+└── README.md
 
+## 🚀 Usage
+Open `index.html` in your browser.
+
+## 🌍 GitHub Pages
+Enable Pages → main branch → root folder
+
+## 👨‍💻 Developer
+Developed by Amine ghanjfa ❤️
