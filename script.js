@@ -56,11 +56,23 @@ function compute() {
         case '+': result = prev + current; break;
         case '-': result = prev - current; break;
         case '*': result = prev * current; break;
-        case '/': result = current === 0 ? (currentOperand='Error', previousOperand='', operation=null, updateDisplay(), null) : prev / current; break;
+        case '/': 
+            if (current === 0) {
+                currentOperand = 'Error';
+                previousOperand = '';
+                operation = null;
+                updateDisplay();
+                return;
+            }
+            result = prev / current; 
+            break;
         case '^': result = Math.pow(prev, current); break;
         default: return;
     }
-    if(result!==null) currentOperand = Math.round(result * 100000000) / 100000000;
+    if (result !== null) {
+        // Limit precision to avoid floating point issues
+        currentOperand = parseFloat(result.toFixed(8));
+    }
     operation = null;
     previousOperand = '';
     updateDisplay();
@@ -71,17 +83,34 @@ function applyFunction(func) {
     if (isNaN(value)) return;
     let result;
     switch (func) {
-        case 'sin': result = Math.sin(value*Math.PI/180); break;
-        case 'cos': result = Math.cos(value*Math.PI/180); break;
-        case 'tan': result = Math.tan(value*Math.PI/180); break;
-        case 'log': if(value<=0){currentOperand='Error'; updateDisplay(); return;} result=Math.log10(value); break;
-        case 'sqrt': if(value<0){currentOperand='Error'; updateDisplay(); return;} result=Math.sqrt(value); break;
-        case 'pow': result=Math.pow(value,2); break;
-        case 'exp': result=Math.exp(value); break;
-        case 'pi': currentOperand=Math.PI.toString(); updateDisplay(); return;
+        case 'sin': result = Math.sin(value * Math.PI / 180); break; // Assuming input is in degrees
+        case 'cos': result = Math.cos(value * Math.PI / 180); break; // Assuming input is in degrees
+        case 'tan': result = Math.tan(value * Math.PI / 180); break; // Assuming input is in degrees
+        case 'log': 
+            if (value <= 0) {
+                currentOperand = 'Error'; 
+                updateDisplay(); 
+                return;
+            } 
+            result = Math.log10(value); 
+            break;
+        case 'sqrt': 
+            if (value < 0) {
+                currentOperand = 'Error'; 
+                updateDisplay(); 
+                return;
+            } 
+            result = Math.sqrt(value); 
+            break;
+        case 'pow': result = Math.pow(value, 2); break;
+        case 'exp': result = Math.exp(value); break;
+        case 'pi': 
+            currentOperand = Math.PI.toString(); 
+            updateDisplay(); 
+            return;
         default: return;
     }
-    currentOperand = Math.round(result*100000000)/100000000;
+    currentOperand = parseFloat(result.toFixed(8));
     updateDisplay();
 }
 
