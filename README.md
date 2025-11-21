@@ -51,4 +51,3 @@ The project is ready to be deployed on any static hosting service (e.g., GitHub 
 Developed by Amine Ghanjfa.
 
 ---
-*This README was professionally enhanced by Manus AI.*
