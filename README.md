@@ -1,53 +1,49 @@
-# 🧮 Scientific Calculator
+# Scientific Calculator
 
-[![Scientific Calculator Icon](scientific-calculator-icon.jpg)](./index.html)
+A responsive browser-based scientific calculator built with **HTML, CSS, and vanilla JavaScript**. The project focuses on clear interface design, reusable calculator logic, keyboard support, and responsive behaviour.
 
-## ✨ Overview
+## Features
 
-This is a fully functional, modern **Scientific Calculator** built using standard web technologies: HTML, CSS, and JavaScript. It is designed to be user-friendly and responsive, providing both basic arithmetic operations and a comprehensive set of scientific functions.
+- Basic arithmetic: addition, subtraction, multiplication, and division.
+- Scientific functions including `sin`, `cos`, `tan`, `log`, square root, powers, `eˣ`, and `π`.
+- Keyboard input for a faster desktop experience.
+- Responsive layout for desktop and mobile screens.
+- Separated HTML structure, CSS styling, and JavaScript behaviour.
+- Clear visual feedback for the current expression and result.
 
-The project is a great example of a pure front-end application, demonstrating clean separation of concerns between structure (`index.html`), presentation (`styles.css`), and logic (`script.js`).
+## Technology stack
 
-## 🚀 Features
+| Area | Technologies |
+| --- | --- |
+| Structure | HTML5 |
+| Styling | CSS3, Flexbox, responsive media queries |
+| Logic | Vanilla JavaScript |
+| Deployment | Compatible with static hosting |
 
-The calculator supports the following operations:
+## Run locally
 
-| Category | Operations |
-| :--- | :--- |
-| **Basic Arithmetic** | Addition (`+`), Subtraction (`-`), Multiplication (`×`), Division (`÷`) |
-| **Scientific Functions** | Sine (`sin`), Cosine (`cos`), Tangent (`tan`), Logarithm base 10 (`log`), Square Root (`√`), Power of 2 (`x²`), Exponential (`eˣ`), Power of Y (`xʸ`), Pi (`π`) |
-| **Utility** | All Clear (`AC`), Backspace (`⌫`), Decimal Point (`.`), Equals (`=`) |
+```bash
+git clone https://github.com/codebyamine/scientific-calculator.git
+cd scientific-calculator
+```
 
-It also includes full keyboard support for a seamless user experience.
+Open `index.html` in a browser. No build tools or external dependencies are required.
 
-## 💻 Technologies Used
+## Project structure
 
-*   **HTML5:** For the structural markup of the calculator interface.
-*   **CSS3:** For modern, responsive styling and a visually appealing gradient-based design.
-*   **JavaScript (ES6+):** For all the calculator's logic and interactivity.
+```text
+scientific-calculator/
+├── index.html   # Calculator interface
+├── styles.css   # Layout and responsive styling
+├── script.js    # Calculator state and operations
+├── scientific-calculator-icon.jpg
+└── README.md
+```
 
-## 🛠️ Usage
+## Learning objectives
 
-### Prerequisites
+This project was created to practise DOM manipulation, event handling, expression evaluation, keyboard interaction, responsive CSS, and separating presentation from application logic.
 
-You only need a modern web browser (Chrome, Firefox, Edge, Safari, etc.).
+## Author
 
-### Running Locally
-
-1.  **Clone the repository:**
-    ```bash
-    git clone https://github.com/codebyamine/scientific-calculator.git
-    cd scientific-calculator
-    ```
-2.  **Open the file:**
-    Simply open the `index.html` file in your web browser.
-
-### Deployment
-
-The project is ready to be deployed on any static hosting service (e.g., GitHub Pages, Netlify, Vercel).
-
-## 👨‍💻 Developer
-
-Developed by Amine Ghanjfa.
-
----
+**Amine Ghanjfa** — [GitHub](https://github.com/codebyamine) · [LinkedIn](https://www.linkedin.com/in/amine-ghanjfa-82a33833b/)
